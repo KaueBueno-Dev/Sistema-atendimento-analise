@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "nome": "Marina Costa",
+    "ocupado": false
+  },
+  {
+    "id": 2,
+    "nome": "Pedro Alves",
+    "ocupado": false
+  }
+]

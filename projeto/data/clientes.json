@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Souza",
+    "telefone": "(11) 90000-0001",
+    "prioridade": true,
+    "ativo": true
+  },
+  {
+    "id": 2,
+    "nome": "Bruno Lima",
+    "telefone": "(11) 90000-0002",
+    "prioridade": false,
+    "ativo": true
+  },
+  {
+    "id": 3,
+    "nome": "Carla Rocha",
+    "telefone": "(11) 90000-0003",
+    "prioridade": false,
+    "ativo": true
+  },
+  {
+    "id": 53246,
+    "nome": "Ana maria braga",
+    "telefone": "1140028922",
+    "prioridade": false,
+    "ativo": true
+  },
+  {
+    "id": 1234,
+    "nome": "Kaue bueno de freitas",
+    "telefone": "15997267120",
+    "prioridade": true,
+    "ativo": true
+  },
+  {
+    "id": 4321,
+    "nome": "Joao neto",
+    "telefone": "1189546346",
+    "prioridade": false,
+    "ativo": true
+  }
+]

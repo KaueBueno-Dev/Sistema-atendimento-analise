@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "cliente_id": 1,
+    "status": "finalizado",
+    "prioridade": true,
+    "criado_em": "2026-05-28 09:00:00",
+    "chamado_em": "2026-05-28 09:05:00",
+    "finalizado_em": "2026-05-28 09:35:00",
+    "duracao_minutos": 30,
+    "atendente_id": 1
+  },
+  {
+    "id": 2,
+    "cliente_id": 2,
+    "status": "finalizado",
+    "prioridade": false,
+    "criado_em": "2026-05-29 10:00:00",
+    "chamado_em": "2026-05-29 10:10:00",
+    "finalizado_em": "2026-05-29 10:35:00",
+    "duracao_minutos": 25,
+    "atendente_id": 2
+  },
+  {
+    "id": 3,
+    "cliente_id": 1234,
+    "status": "na_fila",
+    "prioridade": true,
+    "criado_em": "2026-06-01 22:50:24",
+    "chamado_em": null,
+    "finalizado_em": null,
+    "duracao_minutos": null,
+    "atendente_id": null
+  }
+]
