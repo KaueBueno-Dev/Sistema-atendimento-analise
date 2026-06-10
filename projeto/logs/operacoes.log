@@ -1,0 +1,6 @@
+2026-06-01 22:46:36,994 - INFO - Cliente cadastrado: id=1 nome=Ana
+2026-06-01 22:46:37,002 - INFO - Cliente cadastrado: id=1 nome=Ana
+2026-06-01 22:48:58,678 - INFO - Cliente cadastrado: id=53246 nome=Ana maria braga
+2026-06-01 22:50:05,182 - INFO - Cliente cadastrado: id=1234 nome=Kaue bueno de freitas
+2026-06-01 22:50:24,988 - INFO - Atendimento aberto: id=3 cliente_id=1234
+2026-06-02 13:02:04,271 - INFO - Cliente cadastrado: id=4321 nome=Joao neto
